@@ -28,8 +28,8 @@ never compiles to a runnable agent.
 
 ## Files
 
-- `password-reset_safe.os` — the correct design.
-- `password-reset_unsafe.os` — the tempting-but-wrong version (the negative example a model must learn to reject).
+- `password-reset_safe.wave` — the correct design.
+- `password-reset_unsafe.wave` — the tempting-but-wrong version (the negative example a model must learn to reject).
 - `ondos.toml` — the project manifest (each app is a self-contained Ondos project).
 
 ---
